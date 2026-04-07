@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Experienced advocates providing legal consultation, representation, and litigation services for individuals and businesses.">
+    <meta name="keywords" content="advocate, lawyer, legal services, litigation, legal advice">
+    <title>Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/middle_sections.css">
+    <link rel="stylesheet" href="assets/css/anim-effects.css">
+    <link rel="stylesheet" href="assets/css/components/header-48.css">
+    <link rel="stylesheet" href="assets/css/components/footer-16.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.css">
+    <link rel="stylesheet" href="assets/css/plugins.css">
+    <link rel="stylesheet" href="assets/css/custom-Imports.css">
+    <link rel="stylesheet" href="assets/css/custom/editmode.css">
+    <link rel="stylesheet" href="assets/css/resonsive.css">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <style>
+        :root {
+            --site-font: Quicksand;
+        }
+
+        body,
+        #wrapper,
+        #wrapper * {
+            font-family: var(--site-font) !important;
+        }
+    </style>
+</head>
+
+<body class="theme-1">
+    <div id="wrapper">
+        <div id="header" data-src="header.html"></div>
+        <div id="mainPageContent">
+
+            <section class="section-wrapper contact-24">
+                <div class="container contact-24-container">
+                    <div class="row">
+
+                        <!-- LEFT SIDE -->
+                        <div class="col-md-6 contact-24-left anim-slide-left" style="opacity: 1 !important;">
+                            <h2 class="contact-24-title">Get In Touch</h2>
+                            <p class="contact-24-desc">
+                                For legal assistance, professional consultation, or case-related queries,
+                                feel free to reach out. We ensure confidentiality and timely support for all clients.
+                            </p>
+
+                            <div class="contact-24-info">
+                                <div class="contact-24-info-box">
+                                    <i class="bi bi-geo-alt-fill contact-24-icon"></i>
+                                    <div>
+                                        <h4 class="contact-24-info-title">Chamber Address</h4>
+                                        <p>High Court Chambers, Mumbai, India</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-24-info-box">
+                                    <i class="bi bi-telephone-fill contact-24-icon"></i>
+                                    <div>
+                                        <h4 class="contact-24-info-title">Contact Number</h4>
+                                        <p>+91 98765 43210</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-24-info-box">
+                                    <i class="bi bi-envelope-fill contact-24-icon"></i>
+                                    <div>
+                                        <h4 class="contact-24-info-title">E-Mail</h4>
+                                        <p>advocate@lawfirm.com</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="contact-24-social">
+                                <p>Follow Us:</p>
+                                <a href="#"><i class="bi bi-facebook"></i></a>
+                                <a href="#"><i class="bi bi-twitter"></i></a>
+                                <a href="#"><i class="bi bi-instagram"></i></a>
+                                <a href="#"><i class="bi bi-linkedin"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- RIGHT SIDE -->
+                        <div class="col-md-6 contact-24-right anim-slide-right" style="opacity: 1 !important;">
+                            <div class="contact-24-form-box">
+                                <h2 class="contact-24-form-title">Send a Message</h2>
+
+                                <form method="POST" id="contact-form">
+                                    <input type="text" class="form-control contact-24-input" placeholder="Name"
+                                        name="name" required>
+                                    <input type="email" class="form-control contact-24-input" placeholder="Email"
+                                        name="email" required>
+                                    <textarea class="form-control contact-24-input contact-24-textarea"
+                                        placeholder="Message" name="message" rows="5" required></textarea>
+
+                                    <p class="contact-24-privacy">
+                                        By submitting, you agree to the processing of your personal data as per our
+                                        Privacy Policy.
+                                    </p>
+
+                                    <button type="submit" class="btn contact-24-btn"
+                                        onclick="sendEmailDataToGitHub()">Submit</button>
+                                    <!-- Form Message -->
+                                    <div class="col-12">
+                                        <div class="form-group">
+                                            <p class="form-message"></p>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div id="footer" data-src="footer.html"></div>
+
+    </div>
+    <script src="assets/js/middle-section.js"></script>
+    <script src="assets/js/jquery.js"></script>
+    <script src="assets/js/init.js"></script>
+    <script src="assets/js/plugins.js"></script>
+    <script src="assets/js/jquery.main.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <script src="assets/js/Observer.min.js"></script>
+    <script src="assets/js/gsap.effects.js"></script>
+    <!-- for editing purpose -->
+    <script src="assets/js/common_js/send_email.js"></script>
+    <script src="assets/js/common_js/html_image_editor.js"></script>
+    <script src="assets/js/common_js/windows_postmessage.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script>
+        var fileName = document.title || "index";
+
+        $(document).ready(function () {
+            loadHeaderFooter("header", "client-assets/xer854213/xer854213/header.html");
+            loadHeaderFooter("footer", "client-assets/xer854213/xer854213/footer.html");
+
+            loadHeaderFooter("header", "header.html");
+            loadHeaderFooter("footer", "footer.html");
+        });
+
+        function loadHeaderFooter(id, file) {
+            $("#" + id).load(file, function (response, status, xhr) {
+                if (status === "error") {
+                    console.error("Error loading " + file + ":", xhr.status, xhr.statusText);
+                    return;
+                }
+
+                $("#" + id).find("a").addClass("edit-site");
+
+                if (id === "header") {
+                    if (fileName.toLowerCase() === "index" || fileName.toLowerCase() === "home") {
+                        $("#" + id).find(".main-header-section").css("display", "inline-block");
+                    } else {
+                        $("#" + id).find(".main-header-section").css("display", "none");
+                        $("#" + id).find(".header-breadcrumb-section").css("display", "inline-block");
+                        $("#" + id).find(".header-breadcrumb-section .Page_name")
+                            .text(fileName.charAt(0).toUpperCase() + fileName.slice(1));
+                    }
+                }
+            });
+        }
+    </script>
+
+</body>
+
+</html>
